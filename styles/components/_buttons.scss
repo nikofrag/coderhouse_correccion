@@ -1,0 +1,14 @@
+.btn {
+  background-color: $color-primario;
+  color: $color-secundario;
+  padding: 10px 20px; // Usando px en lugar de rem
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+
+  &:hover {
+    background-color: darken($color-primario, 10%);
+  }
+}

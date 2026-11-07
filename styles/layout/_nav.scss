@@ -1,0 +1,21 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+
+    a {
+      color: $color-texto;
+      text-decoration: none;
+      
+      &:hover {
+        color: $color-primario;
+      }
+    }
+  }
+}
