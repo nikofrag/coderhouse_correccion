@@ -1,9 +1,9 @@
-@use '../utilities/variables' as *;
+@use '../utilities/variables' as v;
 
 body {
-    background-color: $color-bg;
+    background-color: v.$color-bg;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: $color-texto;
+    color: v.$color-texto;
     margin: 0;
 }
 
@@ -15,6 +15,6 @@ main {
 
 h2 {
     font-weight: 700;
-    color: $color-primario;
+    color: v.$color-primario;
     margin-bottom: 1.5rem;
 }

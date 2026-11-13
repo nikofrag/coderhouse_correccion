@@ -1,7 +1,7 @@
-@use '../utilities/variables' as *;
+@use '../utilities/variables' as v;
 
 header {
-    background-color: $color-header;
+    background-color: v.$color-header;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
     border-bottom: 1px solid #282828;
 }

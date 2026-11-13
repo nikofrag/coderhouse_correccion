@@ -1,13 +1,13 @@
-@use '../utilities/variables' as *;
+@use '../utilities/variables' as v;
 
 footer {
-    background-color: $color-footer;
+    background-color: v.$color-footer;
     color: #ffffff;
     text-align: center;
     padding: 2rem 1rem;
     margin-top: 4rem;
     border-top: 1px solid #282828;
-    
+
     p {
         margin: 0.25rem 0;
         color: #888888;

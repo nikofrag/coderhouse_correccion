@@ -1,21 +1,23 @@
+@use '../utilities/variables' as v;
+
 nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-
-  ul {
-    list-style: none;
     display: flex;
-    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
 
-    a {
-      color: $color-texto;
-      text-decoration: none;
-      
-      &:hover {
-        color: $color-primario;
-      }
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 15px;
+
+        a {
+            color: v.$color-texto;
+            text-decoration: none;
+
+            &:hover {
+                color: v.$color-primario;
+            }
+        }
     }
-  }
 }

@@ -1,5 +1,4 @@
-@use '../utilities/variables' as *;
-
+@use '../utilities/variables' as v;
 
 .carousel {
     max-width: 700px;
@@ -7,7 +6,7 @@
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-    border: 1px solid $color-borde;
+    border: 1px solid v.$color-borde;
 }
 
 .img-carousel {
@@ -23,16 +22,15 @@
     margin-bottom: 3rem;
 }
 
-
 .card-grid,
 .card {
-    background-color: $color-secundario !important;
+    background-color: v.$color-secundario; // Sin !important
     padding: 1.5rem;
-    border-radius: 10px !important;
+    border-radius: 10px;                  // Sin !important
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border-top: 4px solid $color-primario !important;
-    border: 1px solid $color-borde !important;
+    border-top: 4px solid v.$color-primario; // Sin !important
+    border: 1px solid v.$color-borde;        // Sin !important
     margin-bottom: 1.5rem;
 
     &:hover {
@@ -41,7 +39,7 @@
     }
 
     h3 {
-        color: $color-primario;
+        color: v.$color-primario;
         font-size: 18px;
         font-weight: 700;
         margin-bottom: 0.75rem;
@@ -49,22 +47,21 @@
 
     p {
         font-size: 14px;
-        color: $color-texto;
+        color: v.$color-texto;
         margin: 0;
     }
 
     ul {
         margin: 0;
         padding-left: 1.2rem;
-
+        
         li {
             font-size: 14px;
-            color: $color-texto;
+            color: v.$color-texto;
             margin-bottom: 0.4rem;
         }
     }
 }
-
 
 .img-producto {
     width: 100%;
