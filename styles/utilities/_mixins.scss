@@ -1,4 +1,6 @@
 
+@use 'variables' as v;
+
 
 @mixin flex-center($direction: row, $justify: center, $align: center) {
   display: flex;
@@ -7,7 +9,28 @@
   align-items: $align;
 }
 
-
 @mixin transition-ease($time: 0.3s) {
   transition: all $time ease-in-out;
+}
+
+
+%card-base {
+  background-color: v.$card-bg;
+  border-radius: 10px;
+  
+  padding: v.$spacing * 1.5; 
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+
+@keyframes float-effect {
+  0% { 
+    transform: translateY(0); 
+  }
+  50% { 
+    transform: translateY(-6px); 
+  }
+  100% { 
+    transform: translateY(0); 
+  }
 }
