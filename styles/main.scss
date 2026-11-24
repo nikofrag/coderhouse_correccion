@@ -1,6 +1,9 @@
 @use 'utilities/variables' as v;
+@use 'utilities/mixins' as m;
 @use 'base/base';
 @use 'base/tipografia';
 @use 'layout/header';
+@use 'layout/nav';
 @use 'layout/footer';
 @use 'components/cards';
+@use 'components/buttons';

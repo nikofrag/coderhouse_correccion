@@ -1,95 +1,101 @@
 @use '../utilities/variables' as v;
-@use '../utilities/mixins' as m; 
+@use '../utilities/mixins' as m;
 
-// 
 %card-base {
-    background-color: v.$color-secundario;
-    padding: 1.5rem;
-    border-radius: 10px;
-    border: 1px solid v.$color-borde;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    // Operador del lenguaje requerido por la consigna:
-    margin-bottom: 1.5rem * 1; 
+  background-color: v.$color-secundario;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid v.$color-borde;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem * 1;
 }
 
-//
 @keyframes card-hover-effect {
-    0% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-7px);
-    }
-    100% {
-        transform: translateY(-5px);
-    }
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+  100% {
+    transform: translateY(-5px);
+  }
 }
 
 .carousel {
-    max-width: 700px;
-    margin: 0 auto 2.5rem auto;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-    border: 1px solid v.$color-borde;
+  max-width: 700px;
+  margin: 0 auto 2.5rem auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  border: 1px solid v.$color-borde;
 }
 
 .img-carousel {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+
+  @media (max-width: 768px) {
+    height: 200px;
+  }
 }
 
 .grid-destacados {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1.5rem;
-    margin-bottom: 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
 }
 
 .card-grid,
 .card {
-    @extend %card-base; 
-    border-top: 4px solid v.$color-primario;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  @extend %card-base;
+  border-top: 4px solid v.$color-primario;
+  @include m.transition-ease(0.3s);
 
-    &:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 8px 25px rgba(0, 128, 128, 0.2);
-        animation: card-hover-effect 0.4s ease forwards; 
-    }
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 128, 128, 0.2);
+    animation: card-hover-effect 0.4s ease forwards;
+  }
 
-    h3 {
-        color: v.$color-primario;
-        font-size: 18px;
-        font-weight: 700;
-        margin-bottom: 0.75rem;
-    }
+  h3 {
+    color: v.$color-primario;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+  }
 
-    p {
-        font-size: 14px;
-        color: v.$color-texto;
-        margin: 0;
-    }
+  p {
+    font-size: 14px;
+    color: v.$color-texto;
+    margin: 0;
+  }
 
-    ul {
-        margin: 0;
-        padding-left: 1.2rem;
-        
-        li {
-            font-size: 14px;
-            color: v.$color-texto;
-            margin-bottom: 0.4rem;
-        }
+  ul {
+    margin: 0;
+    padding-left: 1.2rem;
+
+    li {
+      font-size: 14px;
+      color: v.$color-texto;
+      margin-bottom: 0.4rem;
     }
+  }
 }
 
 .img-producto {
-    width: 100%;
-    height: 160px;
-    object-fit: contain;
-    margin-bottom: 1rem;
-    background-color: #ffffff;
-    padding: 0.5rem;
-    border-radius: 6px;
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  background-color: #ffffff;
+  padding: 0.5rem;
+  border-radius: 6px;
 }
