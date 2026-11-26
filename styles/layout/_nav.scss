@@ -1,23 +1,43 @@
 @use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
 
 nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  ul {
+    list-style: none;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
+    gap: 15px;
+
+    a {
+      color: v.$color-texto;
+      text-decoration: none;
+      @include m.transition-ease(0.2s);
+
+      &:hover,
+      &:focus-visible {
+        color: v.$color-primario;
+      }
+
+      &:focus-visible {
+        outline: 2px solid v.$color-primario;
+        outline-offset: 3px;
+        border-radius: 4px;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 10px;
 
     ul {
-        list-style: none;
-        display: flex;
-        gap: 15px;
-
-        a {
-            color: v.$color-texto;
-            text-decoration: none;
-
-            &:hover {
-                color: v.$color-primario;
-            }
-        }
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
     }
+  }
 }

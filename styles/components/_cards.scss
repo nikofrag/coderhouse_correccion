@@ -7,7 +7,7 @@
   border-radius: 10px;
   border: 1px solid v.$color-borde;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-  margin-bottom: 1.5rem * 1;
+  margin-bottom: 1.5rem;
 }
 
 @keyframes card-hover-effect {
@@ -60,20 +60,20 @@
   @include m.transition-ease(0.3s);
 
   &:hover {
-    transform: translateY(-5px);
     box-shadow: 0 8px 25px rgba(0, 128, 128, 0.2);
     animation: card-hover-effect 0.4s ease forwards;
   }
 
+  h2,
   h3 {
     color: v.$color-primario;
-    font-size: 18px;
+    font-size: 1.125rem;
     font-weight: 700;
     margin-bottom: 0.75rem;
   }
 
   p {
-    font-size: 14px;
+    font-size: 0.875rem;
     color: v.$color-texto;
     margin: 0;
   }
@@ -83,7 +83,7 @@
     padding-left: 1.2rem;
 
     li {
-      font-size: 14px;
+      font-size: 0.875rem;
       color: v.$color-texto;
       margin-bottom: 0.4rem;
     }

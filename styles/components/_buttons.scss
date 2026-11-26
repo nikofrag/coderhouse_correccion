@@ -1,4 +1,6 @@
+@use 'sass:color';
 @use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
 
 .btn {
   background-color: v.$color-primario;
@@ -8,9 +10,22 @@
   border-radius: 4px;
   cursor: pointer;
   text-decoration: none;
-  display: inline-block;
+  @include m.flex-center(row, center, center);
+  @include m.transition-ease(0.25s);
 
-  &:hover {
-    background-color: darken(v.$color-primario, 10%);
+  &:hover,
+  &:focus-visible {
+    background-color: color.adjust(v.$color-primario, $lightness: -10%);
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-texto;
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 576px) {
+    width: 100%;
+    padding: 12px 16px;
   }
 }
