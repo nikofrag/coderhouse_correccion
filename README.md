@@ -1,39 +1,34 @@
-# Overclock Hardware Store 🖥️⚙️
+# Overclock Hardware Store
 
-Proyecto de hardware gaming desarrollado para los cursos de Coderhouse. El sitio web ofrece un catálogo completo de componentes, servicios técnicos especializados y canales de atención, estructurado bajo una arquitectura modular y profesional.
+Web de hardware y periféricos gaming hecha para el curso de Coderhouse. Tiene cinco secciones (Inicio, Productos, Servicios, Nosotros y Contacto), diseño adaptable a distintos tamaños de pantalla y estilos organizados en Sass.
 
-🌐 **Sitio Web en Vivo**: [Ver Overclock Hardware Store online](https://nikofrag.github.io/coderhouse_correccion/index.html)
+## Link del sitio
 
----
+[https://overclock-hardware.netlify.app/](https://overclock-hardware.netlify.app/)
 
-## 🚀 Tecnologías y Herramientas Utilizadas
+## Qué se usó
 
-* **HTML5 / CSS3**: Estructura semántica y maquetación web.
-* **SASS / SCSS**: Metodología modular con preprocesador y compilación a CSS.
-* **Bootstrap 5 (CDN)**: Sistema de grillas responsivas, componentes interactivos y barra de navegación adaptativa.
-* **Git & GitHub**: Control de versiones y despliegue en producción mediante GitHub Pages.
+- HTML5 y CSS3
+- Sass (SCSS) compilado a `css/styles.css`
+- Bootstrap 5
+- AOS para animaciones al hacer scroll
+- Git, GitHub y Netlify
 
----
-
-## 📂 Arquitectura de Estilos (SCSS)
-
-Siguiendo las buenas prácticas de desarrollo frontend, la hoja de estilos fue completamente refactorizada desde CSS plano a una **arquitectura modular de partials** organizada en 4 carpetas obligatorias:
+## Carpetas del proyecto
 
 ```text
-styles/
-│
-├── utilities/        # Variables globales y tokens de diseño
-│   └── _variables.scss
-│
-├── base/             # Estilos globales y reseteo de etiquetas
-│   ├── _base.scss
-│   └── _tipografia.scss
-│
-├── layout/           # Estructura principal y contenedores fijos
-│   ├── _header.scss
-│   └── _footer.scss
-│
-├── components/       # Elementos reutilizables (tarjetas, grillas, etc.)
-│   └── _cards.scss
-│
-└── main.scss         # Archivo maestro (único punto de entrada con @use)
+├── index.html
+├── pages/
+│   ├── productos.html
+│   ├── servicios.html
+│   ├── nosotros.html
+│   └── contacto.html
+├── css/
+│   └── styles.css
+├── img/
+└── styles/
+    ├── utilities/
+    ├── base/
+    ├── layout/
+    ├── components/
+    └── main.scss
