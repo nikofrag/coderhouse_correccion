@@ -2,6 +2,18 @@
 
 body {
     background-color: v.$color-bg;
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(229, 179, 136, 0.92) 0%,
+            rgba(229, 179, 136, 0.72) 48%,
+            rgba(20, 20, 20, 0.55) 100%
+        ),
+        url('../img/fondo-pcb.jpg');
+    background-size: cover, cover;
+    background-position: center top, center bottom;
+    background-repeat: no-repeat, no-repeat;
+    background-attachment: scroll, fixed;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: v.$color-texto;
     margin: 0;

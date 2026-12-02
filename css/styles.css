@@ -1,5 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+.card-grid,
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 2.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+@keyframes float-effect {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
 body {
   background-color: #e5b388;
+  background-image: linear-gradient(to bottom, rgba(229, 179, 136, 0.92) 0%, rgba(229, 179, 136, 0.72) 48%, rgba(20, 20, 20, 0.55) 100%), url("../img/fondo-pcb.jpg");
+  background-size: cover, cover;
+  background-position: center top, center bottom;
+  background-repeat: no-repeat, no-repeat;
+  background-attachment: scroll, fixed;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   color: #121212;
   margin: 0;
@@ -17,10 +42,50 @@ h2 {
   margin-bottom: 1.5rem;
 }
 
+body, h1, h2, h3, h4, h5, h6 {
+  font-family: "Roboto", sans-serif;
+}
+
 header {
   background-color: #e5b388;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
   border-bottom: 1px solid #282828;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+nav ul a {
+  color: #121212;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+nav ul a:hover, nav ul a:focus-visible {
+  color: #008080;
+}
+nav ul a:focus-visible {
+  outline: 2px solid #008080;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
 }
 
 footer {
@@ -37,6 +102,27 @@ footer p {
   font-size: 14px;
 }
 
+.card-grid,
+.card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #d49b6a;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+}
+
+@keyframes card-hover-effect {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+  100% {
+    transform: translateY(-5px);
+  }
+}
 .carousel {
   max-width: 700px;
   margin: 0 auto 2.5rem auto;
@@ -51,6 +137,11 @@ footer p {
   height: 280px;
   object-fit: cover;
 }
+@media (max-width: 768px) {
+  .img-carousel {
+    height: 200px;
+  }
+}
 
 .grid-destacados {
   display: grid;
@@ -58,33 +149,35 @@ footer p {
   gap: 1.5rem;
   margin-bottom: 3rem;
 }
+@media (max-width: 576px) {
+  .grid-destacados {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
 
 .card-grid,
 .card {
-  background-color: #ffffff !important;
-  padding: 1.5rem;
-  border-radius: 10px !important;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  border-top: 4px solid #008080 !important;
-  border: 1px solid #d49b6a !important;
-  margin-bottom: 1.5rem;
+  border-top: 4px solid #008080;
+  transition: all 0.3s ease-in-out;
 }
 .card-grid:hover,
 .card:hover {
-  transform: translateY(-5px);
   box-shadow: 0 8px 25px rgba(0, 128, 128, 0.2);
+  animation: card-hover-effect 0.4s ease forwards;
 }
+.card-grid h2,
 .card-grid h3,
+.card h2,
 .card h3 {
   color: #008080;
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 700;
   margin-bottom: 0.75rem;
 }
 .card-grid p,
 .card p {
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #121212;
   margin: 0;
 }
@@ -95,7 +188,7 @@ footer p {
 }
 .card-grid ul li,
 .card ul li {
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #121212;
   margin-bottom: 0.4rem;
 }
@@ -110,4 +203,31 @@ footer p {
   border-radius: 6px;
 }
 
-/*# sourceMappingURL=styles.css.map */
+.btn {
+  background-color: #008080;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.25s ease-in-out;
+}
+.btn:hover, .btn:focus-visible {
+  background-color: #004d4d;
+  transform: translateY(-2px);
+}
+.btn:focus-visible {
+  outline: 2px solid #121212;
+  outline-offset: 2px;
+}
+@media (max-width: 576px) {
+  .btn {
+    width: 100%;
+    padding: 12px 16px;
+  }
+}
